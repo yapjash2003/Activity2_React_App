@@ -1,0 +1,61 @@
+body{
+  font-family: Verdana, sans-serif;
+    padding: 20px;
+    margin: 20px auto;
+    width: 700px;
+    background-color: peachpuff;
+    color: black;
+    text-shadow:0 0 5px #fff,0 0 10px #9ecaed,0 0 20px #9ecaed;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+.student-info,
+.display-info {
+  border: 3px solid green;
+  background-color: #e6c79c;
+  padding: 20px;
+  width: 350px;
+}
+
+
+.student-info h2,
+.display-info h2 {
+  text-align: center;
+  font-weight: bold;
+  color: purple;
+  margin-bottom: 20px;
+}
+
+.student-info input {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 5px;
+  border: 2px solid #8ecae6;
+  outline: none;
+}
+
+
+.student-info button {
+  margin-right: 10px;
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+
+.display-info p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.display-info strong {
+  font-weight: bold;
+}
